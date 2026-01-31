@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Brew Bliss Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h1>☕ Brew Bliss</h1>
+        <ul>
+            <li><a href="#" onclick="showHome()">Home</a></li>
+            <li><a href="#" onclick="showMenu()">Menu</a></li>
+            <li><a href="#" onclick="showAbout()">About</a></li>
+            <li><a href="#" onclick="showContact()">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div id="content">
+        <h2>Welcome to Brew Bliss!</h2>
+        <p>Your daily dose of happiness in every cup ☕</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<style>
+    body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f3ef;
+    color: #333;
+}
+
+nav {
+    background-color: #6f4e37;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+#content {
+    padding: 40px;
+    text-align: center;
+}
+
+.menu-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+    display: inline-block;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+
+.menu-card h3 {
+    color: #6f4e37;
+    margin-bottom: 10px;
+}
+
+.menu-card p {
+    font-weight: bold;
+    color: #444;
+}
+</style>
+<script>
+    function showHome() {
+    document.getElementById("content").innerHTML = `
+        <h2>Welcome to Brew Bliss ☕</h2>
+        <p>Freshly brewed coffee, cold coffee, cappuccinos, and more!</p>
+        <p>Your perfect cup of happiness awaits.</p>
+    `;
+}
+
+function showMenu() {
+    document.getElementById("content").innerHTML = `
+        <h2>Our Coffee Menu ☕</h2>
+
+        <div class="menu-card">
+            <h3>Espresso</h3>
+            <p>₹150</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Cappuccino</h3>
+            <p>₹200</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Latte</h3>
+            <p>₹220</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Cold Coffee</h3>
+            <p>₹180</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Mocha</h3>
+            <p>₹250</p>
+        </div>
+
+        <div class="menu-card">
+            <h3>Americano</h3>
+            <p>₹170</p>
+        </div>
+    `;
+}
+
+function showAbout() {
+    document.getElementById("content").innerHTML = `
+        <h2>About Brew Bliss 🌟</h2>
+        <p>
+            Brew Bliss is your neighborhood coffee haven, serving freshly brewed beverages with love.
+            We aim to make your coffee experience delightful every day.
+        </p>
+    `;
+}
+
+function showContact() {
+    document.getElementById("content").innerHTML = `
+        <h2>Contact Us 📞</h2>
+        <p>Email: brewbliss@gmail.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Address: 123 Coffee Street, YourCity</p>
+    `;
+}
+</script>
