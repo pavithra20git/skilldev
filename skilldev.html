@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Skill Development Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h1>🚀 SkillDev Academy</h1>
+        <ul>
+            <li><a href="#" onclick="showHome()">Home</a></li>
+            <li><a href="#" onclick="showCourses()">Courses</a></li>
+            <li><a href="#" onclick="showAbout()">About</a></li>
+            <li><a href="#" onclick="showContact()">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Content Area -->
+    <div id="content">
+        <h2>Welcome to SkillDev Academy</h2>
+        <p>Empowering you with the skills of tomorrow.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<style>
+    body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+nav {
+    background-color: #0077b6;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+#content {
+    padding: 50px;
+    text-align: center;
+}
+
+.course-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 20px;
+    display: inline-block;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-card h3 {
+    color: #0077b6;
+    margin-bottom: 10px;
+}
+
+.course-card p {
+    color: #444;
+}
+</style>
+<script>
+    function showHome() {
+    document.getElementById("content").innerHTML = `
+        <h2>Welcome to SkillDev Academy 🚀</h2>
+        <p>Learn new skills, enhance your career, and achieve your goals.</p>
+        <p>Join hundreds of learners growing every day.</p>
+    `;
+}
+
+function showCourses() {
+    document.getElementById("content").innerHTML = `
+        <h2>Our Courses 📚</h2>
+
+        <div class="course-card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript, React</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Data Science</h3>
+            <p>Python, ML, AI, Data Analysis</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Cybersecurity</h3>
+            <p>Network Security, Ethical Hacking, Security Tools</p>
+        </div>
+
+        <div class="course-card">
+            <h3>Cloud Computing</h3>
+            <p>AWS, Azure, Google Cloud</p>
+        </div>
+    `;
+}
+
+function showAbout() {
+    document.getElementById("content").innerHTML = `
+        <h2>About SkillDev Academy 🌟</h2>
+        <p>
+            SkillDev Academy is dedicated to providing high-quality training programs
+            in technology and professional skills. Our mission is to empower learners
+            to succeed in the digital world.
+        </p>
+    `;
+}
+
+function showContact() {
+    document.getElementById("content").innerHTML = `
+        <h2>Contact Us 📞</h2>
+        <p>Email: info@skilldevacademy.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Address: 456 Knowledge Lane, YourCity</p>
+    `;
+}
+</script>
